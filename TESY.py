@@ -541,7 +541,7 @@ def login():
             query = "SELECT * FROM Staff WHERE StaffEmail = ?"
             staff = execute_query(query, (username,), cache_timeout=None)  # 不缓存登录查询
             
-            if not staff or password != "admin":
+            if not staff or password != "afshan":
                 flash("用户名或密码无效")
             else:
                 staff = staff[0]
